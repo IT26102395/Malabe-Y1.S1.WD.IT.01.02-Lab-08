@@ -12,12 +12,13 @@ public class IT26102395Lab8Q3 {
 
         while (i < 6) {
 
-            System.out.print("Enter a Positive Number (" + (i + 1) + "/6): ");
+            System.out.print("Enter Positive Number: ");
             int num = input.nextInt();
 
             if (num <= 0) {
-                System.out.println("Error: Please Enter ONLY Positive Numbers");
-            } else {
+                System.out.println("Please Enter Positive Number");
+            }
+            else {
                 numbers[i] = num;
                 i++;
             }
@@ -25,17 +26,20 @@ public class IT26102395Lab8Q3 {
 
         int max = numbers[0];
 
-        System.out.println("Array Contents:");
-
         for (int j = 0; j < 6; j++) {
-            System.out.print(numbers[j] + " ");
 
             if (numbers[j] > max) {
                 max = numbers[j];
             }
         }
 
+        System.out.println("Array Contents:");
+
+        for (int j = 0; j < 6; j++) {
+            System.out.print(numbers[j] + " ");
+        }
+
         System.out.println();
-        System.out.println("The Maximum Number Entered: " + max);
+        System.out.println("Maximum Number: " + max);
     }
 }
